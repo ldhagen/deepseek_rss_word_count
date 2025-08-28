@@ -1,0 +1,100 @@
+{
+    "feeds": [
+        {
+            "url": "https:\/\/rss.nytimes.com\/services\/xml\/rss\/nyt\/HomePage.xml",
+            "name": "New York Times - Home Page"
+        },
+        {
+            "url": "https:\/\/feeds.bbci.co.uk\/news\/rss.xml",
+            "name": "BBC News"
+        },
+        {
+            "url": "https:\/\/www.theguardian.com\/world\/rss",
+            "name": "The Guardian - World News"
+        },
+        {
+            "url": "https:\/\/www.reuters.com\/feed\/",
+            "name": "Reuters News"
+        },
+        {
+            "url": "https:\/\/www.npr.org\/rss\/rss.php",
+            "name": "NPR News"
+        },
+        {
+            "url": "https:\/\/www.wired.com\/feed\/rss",
+            "name": "Wired"
+        },
+        {
+            "url": "https:\/\/techcrunch.com\/feed\/",
+            "name": "TechCrunch"
+        },
+        {
+            "url": "https:\/\/arstechnica.com\/feed\/",
+            "name": "Ars Technica"
+        },
+        {
+            "url": "https:\/\/www.techmeme.com\/feed.xml",
+            "name": "Techmeme"
+        },
+        {
+            "url": "https:\/\/hnrss.org\/frontpage",
+            "name": "Hacker News Front Page"
+        },
+        {
+            "url": "https:\/\/www.reddit.com\/r\/programming\/.rss",
+            "name": "Reddit - Programming"
+        },
+        {
+            "url": "https:\/\/www.reddit.com\/r\/technology\/.rss",
+            "name": "Reddit - Technology"
+        },
+        {
+            "url": "https:\/\/www.php.net\/news.rss",
+            "name": "PHP News"
+        },
+        {
+            "url": "https:\/\/github.blog\/feed\/",
+            "name": "GitHub Blog"
+        },
+        {
+            "url": "https:\/\/stackoverflow.com\/feeds",
+            "name": "Stack Overflow"
+        },
+        {
+            "url": "https:\/\/developer.mozilla.org\/en-US\/blog\/rss.xml",
+            "name": "MDN Web Docs Blog"
+        },
+        {
+            "url": "https:\/\/css-tricks.com\/feed\/",
+            "name": "CSS-Tricks"
+        },
+        {
+            "url": "https:\/\/www.smashingmagazine.com\/feed\/",
+            "name": "Smashing Magazine"
+        },
+        {
+            "url": "https:\/\/aws.amazon.com\/blogs\/aws\/feed\/",
+            "name": "AWS Blog"
+        },
+        {
+            "url": "https:\/\/cloud.google.com\/blog\/feeds",
+            "name": "Google Cloud Blog"
+        },
+        {
+            "url": "https:\/\/blog.docker.com\/feed\/",
+            "name": "Docker Blog"
+        },
+        {
+            "url": "https:\/\/kubernetes.io\/feed.xml",
+            "name": "Kubernetes Blog"
+        },
+        {
+            "url": "https:\/\/www.linux.com\/feed\/",
+            "name": "Linux.com News"
+        },
+        {
+            "url": "https:\/\/www.ubuntu.com\/blog\/feed",
+            "name": "Ubuntu Blog"
+        }
+    ]
+}
